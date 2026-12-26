@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "0178c896380848bc5b0c",
+  "position": {
+    "x": 960,
+    "y": 99,
+    "z": 7000,
+    "width": 296,
+    "height": 122,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RevenueMonthly"
+                    }
+                  },
+                  "Property": "Logo Churn Rate"
+                }
+              },
+              "queryRef": "RevenueMonthly.Logo Churn Rate",
+              "nativeQueryRef": "Logo Churn Rate",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Logo Churn Rate'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

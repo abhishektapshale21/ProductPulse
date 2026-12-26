@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "70162de85a597d3759cd",
+  "position": {
+    "x": 18,
+    "y": 99,
+    "z": 4000,
+    "width": 614,
+    "height": 280,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FeatureMonthly"
+                    }
+                  },
+                  "Property": "feature"
+                }
+              },
+              "queryRef": "FeatureMonthly.feature",
+              "nativeQueryRef": "feature",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FeatureMonthly"
+                    }
+                  },
+                  "Property": "Adoption Rate"
+                }
+              },
+              "queryRef": "FeatureMonthly.Adoption Rate",
+              "nativeQueryRef": "Adoption Rate",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "FeatureMonthly"
+                  }
+                },
+                "Property": "Adoption Rate"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Latest selected month feature adoption'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "f687a7eb77ee1c7ab467",
+  "position": {
+    "x": 18,
+    "y": 100,
+    "z": 4000,
+    "width": 610,
+    "height": 120,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CohortRetention"
+                    }
+                  },
+                  "Property": "Month 12 Retention"
+                }
+              },
+              "queryRef": "CohortRetention.Month 12 Retention",
+              "nativeQueryRef": "Month 12 Retention",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Month 12 retention'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "bf8dfbcc3d20c6b8d7d7",
+  "position": {
+    "x": 18,
+    "y": 478,
+    "z": 10000,
+    "width": 620,
+    "height": 224,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Month"
+                    }
+                  },
+                  "Property": "month"
+                }
+              },
+              "queryRef": "Month.month",
+              "nativeQueryRef": "month",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RevenueMonthly"
+                    }
+                  },
+                  "Property": "New Accounts"
+                }
+              },
+              "queryRef": "RevenueMonthly.New Accounts",
+              "nativeQueryRef": "New Accounts",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RevenueMonthly"
+                    }
+                  },
+                  "Property": "Churned Accounts"
+                }
+              },
+              "queryRef": "RevenueMonthly.Churned Accounts",
+              "nativeQueryRef": "Churned Accounts",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Month"
+                  }
+                },
+                "Property": "month"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'New and churned accounts by month'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

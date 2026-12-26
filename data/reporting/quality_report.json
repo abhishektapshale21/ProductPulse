@@ -1,0 +1,49 @@
+{
+  "source_tables": {
+    "customers": {
+      "raw_rows": 1201,
+      "clean_rows": 1200,
+      "duplicates_removed": 1
+    },
+    "subscriptions": {
+      "raw_rows": 1201,
+      "clean_rows": 1200,
+      "duplicates_removed": 1
+    },
+    "usage": {
+      "raw_rows": 15352,
+      "clean_rows": 15337,
+      "duplicates_removed": 15
+    },
+    "support": {
+      "raw_rows": 4735,
+      "clean_rows": 4731,
+      "duplicates_removed": 4
+    },
+    "invoices": {
+      "raw_rows": 15352,
+      "clean_rows": 15337,
+      "duplicates_removed": 15
+    }
+  },
+  "failed_checks": {
+    "fk_integrity": 0,
+    "signup_matches_start": 0,
+    "usage_temporal": 0,
+    "ticket_temporal": 0,
+    "invoice_temporal": 0,
+    "invoice_proration": 0,
+    "revenue_bridge": 0,
+    "eligible_bounds": 0,
+    "cohort_bounds": 0,
+    "driver_timing": 0,
+    "snapshot_invoice_coverage": 0
+  },
+  "reporting_rows": {
+    "RevenueMonthly": 314,
+    "FeatureMonthly": 1256,
+    "ChurnDrivers": 839,
+    "CohortRetention": 4205
+  },
+  "data_origin": "Deterministic synthetic demonstration, seed 4217; dates Jan 2023\u2013Dec 2025"
+}

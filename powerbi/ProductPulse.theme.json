@@ -1,0 +1,14 @@
+{
+  "name": "ProductPulse",
+  "dataColors": [
+    "#1B5FD1",
+    "#08A9A2",
+    "#F2A65A",
+    "#62798C",
+    "#724DC5",
+    "#E1695C"
+  ],
+  "background": "#F2F6FA",
+  "foreground": "#142840",
+  "tableAccent": "#1B5FD1"
+}

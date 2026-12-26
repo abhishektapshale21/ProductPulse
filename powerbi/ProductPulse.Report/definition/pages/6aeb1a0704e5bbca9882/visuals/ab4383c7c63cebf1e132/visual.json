@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "ab4383c7c63cebf1e132",
+  "position": {
+    "x": 18,
+    "y": 100,
+    "z": 4000,
+    "width": 400,
+    "height": 120,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ChurnDrivers"
+                    }
+                  },
+                  "Property": "Account Month Exposures"
+                }
+              },
+              "queryRef": "ChurnDrivers.Account Month Exposures",
+              "nativeQueryRef": "Account Month Exposures",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Account-month exposures'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "99297d7ed11152ca6f6c",
+  "position": {
+    "x": 18,
+    "y": 238,
+    "z": 7000,
+    "width": 615,
+    "height": 232,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ChurnDrivers"
+                    }
+                  },
+                  "Property": "engagement"
+                }
+              },
+              "queryRef": "ChurnDrivers.engagement",
+              "nativeQueryRef": "engagement",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ChurnDrivers"
+                    }
+                  },
+                  "Property": "support_bucket"
+                }
+              },
+              "queryRef": "ChurnDrivers.support_bucket",
+              "nativeQueryRef": "support_bucket",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ChurnDrivers"
+                    }
+                  },
+                  "Property": "Driver Churn Rate"
+                }
+              },
+              "queryRef": "ChurnDrivers.Driver Churn Rate",
+              "nativeQueryRef": "Driver Churn Rate",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Churn by prior engagement and slow ticket'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

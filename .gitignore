@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.pbix
+.pbi/
+**/.pbi/
+data/reporting/*.sqlite
+data/raw/*.csv
+data/reporting/*.csv
+assets/*.xlsx

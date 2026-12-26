@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "417b8b16461f434dfe9c",
+  "position": {
+    "x": 646,
+    "y": 99,
+    "z": 6000,
+    "width": 296,
+    "height": 122,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RevenueMonthly"
+                    }
+                  },
+                  "Property": "Active Accounts"
+                }
+              },
+              "queryRef": "RevenueMonthly.Active Accounts",
+              "nativeQueryRef": "Active Accounts",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Active Accounts'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

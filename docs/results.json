@@ -1,0 +1,69 @@
+{
+  "as_of_month": "2025-12",
+  "mrr": 107299.0,
+  "arr": 1287588.0,
+  "active_accounts": 751,
+  "beginning_accounts": 731,
+  "new_accounts": 37,
+  "churned_accounts": 17,
+  "logo_churn_rate": 0.023255813953488372,
+  "invoiced_revenue": 106366.56,
+  "adoption": [
+    {
+      "feature": "Analytics",
+      "eligible_accounts": 751,
+      "adopted_accounts": 729,
+      "adoption_rate": 0.9707057257
+    },
+    {
+      "feature": "Automation",
+      "eligible_accounts": 751,
+      "adopted_accounts": 619,
+      "adoption_rate": 0.8242343542
+    },
+    {
+      "feature": "Collaboration",
+      "eligible_accounts": 751,
+      "adopted_accounts": 702,
+      "adoption_rate": 0.9347536618
+    },
+    {
+      "feature": "Integrations",
+      "eligible_accounts": 751,
+      "adopted_accounts": 522,
+      "adoption_rate": 0.6950732357
+    }
+  ],
+  "drivers": [
+    {
+      "engagement": "9+ sessions",
+      "support_bucket": "No slow ticket",
+      "at_risk_accounts": 10665,
+      "churned_accounts": 197,
+      "churn_rate": 0.0184716362
+    },
+    {
+      "engagement": "9+ sessions",
+      "support_bucket": "Slow (>24h)",
+      "at_risk_accounts": 500,
+      "churned_accounts": 31,
+      "churn_rate": 0.062
+    },
+    {
+      "engagement": "Low (<9)",
+      "support_bucket": "No slow ticket",
+      "at_risk_accounts": 2715,
+      "churned_accounts": 192,
+      "churn_rate": 0.070718232
+    },
+    {
+      "engagement": "Low (<9)",
+      "support_bucket": "Slow (>24h)",
+      "at_risk_accounts": 257,
+      "churned_accounts": 29,
+      "churn_rate": 0.1128404669
+    }
+  ],
+  "retention_age12": 0.6580732700135685,
+  "retention_age12_denominator": 737
+}

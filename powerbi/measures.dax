@@ -1,0 +1,45 @@
+// Create each named measure separately in Power BI. Table in comment.
+
+// RevenueMonthly
+MRR = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(SUM(RevenueMonthly[mrr]), KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: $#,##0.00
+ARR = [MRR] * 12
+// Format: $#,##0.00
+Active Accounts = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(SUM(RevenueMonthly[active_accounts]), KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: #,##0
+Beginning Accounts = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(SUM(RevenueMonthly[beginning_accounts]), KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: #,##0
+New Accounts = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(SUM(RevenueMonthly[new_accounts]), KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: #,##0
+Churned Accounts = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(SUM(RevenueMonthly[churned_accounts]), KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: #,##0
+Logo Churn Rate = DIVIDE([Churned Accounts], [Beginning Accounts])
+// Format: 0.0%
+Net MRR Change = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(SUM(RevenueMonthly[new_mrr])-SUM(RevenueMonthly[churned_mrr]), KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: $#,##0.00
+Invoiced Revenue = SUM(RevenueMonthly[invoiced_revenue])
+// Format: $#,##0.00
+MRR per Account = DIVIDE([MRR],[Active Accounts])
+// Format: $#,##0.00
+
+// FeatureMonthly
+Adoption Rate = VAR CurrentMonth = MAX('Month'[month]) RETURN CALCULATE(DIVIDE(SUM(FeatureMonthly[adopted_accounts]),SUM(FeatureMonthly[eligible_accounts])),KEEPFILTERS('Month'[month] = CurrentMonth))
+// Format: 0.0%
+Adopted Accounts = VAR CurrentMonth = MAX('Month'[month]) RETURN IF(HASONEVALUE(FeatureMonthly[feature]),CALCULATE(SUM(FeatureMonthly[adopted_accounts]),KEEPFILTERS('Month'[month] = CurrentMonth)))
+// Format: #,##0
+
+// ChurnDrivers
+Driver Churn Rate = DIVIDE(SUM(ChurnDrivers[churned_accounts]),SUM(ChurnDrivers[at_risk_accounts]))
+// Format: 0.0%
+Account Month Exposures = SUM(ChurnDrivers[at_risk_accounts])
+// Format: #,##0
+Driver Churned Accounts = SUM(ChurnDrivers[churned_accounts])
+// Format: #,##0
+
+// CohortRetention
+Retention Rate = IF(HASONEVALUE(CohortRetention[age_months]),DIVIDE(SUM(CohortRetention[retained_accounts]),SUM(CohortRetention[cohort_size])))
+// Format: 0.0%
+Month 12 Retention = CALCULATE(DIVIDE(SUM(CohortRetention[retained_accounts]),SUM(CohortRetention[cohort_size])),CohortRetention[age_months]=12)
+// Format: 0.0%
+Month 12 Eligible Accounts = CALCULATE(SUM(CohortRetention[cohort_size]),CohortRetention[age_months]=12)
+// Format: #,##0

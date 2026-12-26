@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "a948744925af464091ff",
+  "position": {
+    "x": 850,
+    "y": 100,
+    "z": 6000,
+    "width": 412,
+    "height": 120,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ChurnDrivers"
+                    }
+                  },
+                  "Property": "Driver Churn Rate"
+                }
+              },
+              "queryRef": "ChurnDrivers.Driver Churn Rate",
+              "nativeQueryRef": "Driver Churn Rate",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Observed transition churn rate'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

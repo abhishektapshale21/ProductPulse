@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "4fafd8a9ba3eabfbfb69",
+  "position": {
+    "x": 650,
+    "y": 100,
+    "z": 5000,
+    "width": 612,
+    "height": 120,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CohortRetention"
+                    }
+                  },
+                  "Property": "Month 12 Eligible Accounts"
+                }
+              },
+              "queryRef": "CohortRetention.Month 12 Eligible Accounts",
+              "nativeQueryRef": "Month 12 Eligible Accounts",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Month 12 eligible accounts'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
